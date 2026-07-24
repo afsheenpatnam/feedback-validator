@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Submissions</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page-plain">
+    <div class="form-panel-inner form-panel-inner-wide card-plain">
+      <h1>Submissions (<%= submissions.length %>)</h1>
+
+      <% if (submissions.length === 0) { %>
+        <p class="empty-note">No submissions yet.</p>
+      <% } else { %>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Subject</th>
+                <th>Message</th>
+                <th>Submitted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% submissions.forEach(s => { %>
+                <tr>
+                  <td><%= s.id %></td>
+                  <td><%= s.name %></td>
+                  <td><%= s.email %></td>
+                  <td><%= s.phone || '-' %></td>
+                  <td><%= s.subject %></td>
+                  <td><%= s.message %></td>
+                  <td><%= s.submittedAt %></td>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        </div>
+      <% } %>
+
+      <button type="button" onclick="window.location.href='/'">Back to form</button>
+    </div>
+  </div>
+</body>
+</html>

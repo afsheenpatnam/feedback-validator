@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7c9d6"/>
+      <stop offset="50%" stop-color="#e893ab"/>
+      <stop offset="100%" stop-color="#c15c7d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#rose)"/>
+
+  <!-- continuous meandering branch, top to bottom -->
+  <path d="M40 -10 C 120 60, 60 140, 140 210 C 210 270, 160 340, 230 400
+           C 300 455, 250 520, 320 580 C 390 635, 340 700, 410 760
+           C 460 800, 430 850, 480 910"
+        stroke="#5b3a3a" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M540 -10 C 470 70, 520 150, 450 220 C 390 280, 430 350, 360 410"
+        stroke="#5b3a3a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- offshoot twigs -->
+  <g stroke="#5b3a3a" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.75">
+    <path d="M120 60 C 100 40, 80 35, 60 20"/>
+    <path d="M140 210 C 165 195, 185 200, 205 185"/>
+    <path d="M230 400 C 255 385, 275 390, 295 372"/>
+    <path d="M320 580 C 345 565, 365 570, 385 552"/>
+    <path d="M410 760 C 435 745, 455 750, 475 732"/>
+  </g>
+
+  <!-- cluster template reused via multiple <g> groups at different points -->
+  <g id="c1" transform="translate(60,40)">
+    <g fill="#fbe1e8">
+      <circle cx="20" cy="10" r="16"/>
+      <circle cx="44" cy="0" r="14"/>
+      <circle cx="65" cy="14" r="16"/>
+      <circle cx="46" cy="26" r="13"/>
+    </g>
+    <g fill="#f2a9bf">
+      <circle cx="42" cy="12" r="8"/>
+    </g>
+  </g>
+
+  <g transform="translate(150, 195)">
+    <g fill="#f2a9bf">
+      <circle cx="20" cy="10" r="14"/>
+      <circle cx="42" cy="0" r="12"/>
+      <circle cx="60" cy="13" r="14"/>
+      <circle cx="43" cy="24" r="11"/>
+    </g>
+    <g fill="#fbe1e8">
+      <circle cx="40" cy="11" r="7"/>
+    </g>
+  </g>
+
+  <g transform="translate(60, 380)">
+    <g fill="#fbe1e8">
+      <circle cx="20" cy="10" r="15"/>
+      <circle cx="43" cy="0" r="13"/>
+      <circle cx="63" cy="13" r="15"/>
+      <circle cx="45" cy="25" r="12"/>
+    </g>
+    <g fill="#f2a9bf">
+      <circle cx="41" cy="11" r="8"/>
+    </g>
+  </g>
+
+  <g transform="translate(240, 355)">
+    <g fill="#f2a9bf">
+      <circle cx="16" cy="8" r="11"/>
+      <circle cx="33" cy="0" r="10"/>
+      <circle cx="47" cy="10" r="11"/>
+    </g>
+  </g>
+
+  <g transform="translate(150, 560)">
+    <g fill="#f2a9bf">
+      <circle cx="20" cy="10" r="14"/>
+      <circle cx="42" cy="0" r="12"/>
+      <circle cx="60" cy="13" r="14"/>
+      <circle cx="43" cy="24" r="11"/>
+    </g>
+    <g fill="#fbe1e8">
+      <circle cx="40" cy="11" r="7"/>
+    </g>
+  </g>
+
+  <g transform="translate(330, 578)">
+    <g fill="#fbe1e8">
+      <circle cx="18" cy="9" r="13"/>
+      <circle cx="38" cy="0" r="11"/>
+      <circle cx="54" cy="12" r="13"/>
+    </g>
+    <g fill="#f2a9bf">
+      <circle cx="37" cy="10" r="7"/>
+    </g>
+  </g>
+
+  <g transform="translate(60, 738)">
+    <g fill="#f2a9bf">
+      <circle cx="20" cy="10" r="15"/>
+      <circle cx="43" cy="0" r="13"/>
+      <circle cx="63" cy="13" r="15"/>
+      <circle cx="45" cy="25" r="12"/>
+    </g>
+    <g fill="#fbe1e8">
+      <circle cx="41" cy="11" r="8"/>
+    </g>
+  </g>
+
+  <g transform="translate(420, 758)">
+    <g fill="#fbe1e8">
+      <circle cx="16" cy="8" r="12"/>
+      <circle cx="34" cy="0" r="10"/>
+      <circle cx="49" cy="10" r="12"/>
+    </g>
+  </g>
+
+  <!-- scattered single petals for texture across the gaps -->
+  <g fill="#fbe1e8" opacity="0.75">
+    <circle cx="260" cy="120" r="7"/>
+    <circle cx="480" cy="280" r="8"/>
+    <circle cx="120" cy="480" r="7"/>
+    <circle cx="420" cy="460" r="6"/>
+    <circle cx="220" cy="660" r="7"/>
+    <circle cx="500" cy="640" r="6"/>
+  </g>
+</svg>

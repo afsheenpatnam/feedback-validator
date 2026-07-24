@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submission Received</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <main class="form-panel">
+      <div class="form-panel-inner">
+        <h1>Thanks, <%= name %>!</h1>
+
+        <dl class="summary">
+          <div class="summary-row">
+            <dt>Name</dt>
+            <dd><%= name %></dd>
+          </div>
+          <div class="summary-row">
+            <dt>Email</dt>
+            <dd><%= email %></dd>
+          </div>
+          <% if (phone) { %>
+          <div class="summary-row">
+            <dt>Phone</dt>
+            <dd><%= phone %></dd>
+          </div>
+          <% } %>
+          <div class="summary-row">
+            <dt>Subject</dt>
+            <dd><%= subject %></dd>
+          </div>
+          <div class="summary-row">
+            <dt>Message</dt>
+            <dd><%= message %></dd>
+          </div>
+          <div class="summary-row">
+            <dt>Submitted</dt>
+            <dd><%= submittedAt %></dd>
+          </div>
+        </dl>
+
+        <button type="button" onclick="window.location.href='/'">Submit another response</button>
+        <p class="bottom-link"><a href="/submissions">View all submissions</a></p>
+      </div>
+    </main>
+
+    <aside class="side-panel" style="background-image: url('/blossom.svg')">
+      <div class="side-callout">
+        Thanks for helping us build something better, one response at a time.
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
